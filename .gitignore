@@ -1,0 +1,9 @@
+# bibliotecas baixadas pelo npm
+node_modules/
+
+# segredos
+.env
+
+# dados reais da loja
+dados/
+*.csv
