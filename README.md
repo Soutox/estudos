@@ -11,3 +11,9 @@ Repositório de exercícios do meu curso de engenharia de software.
 
     node ola.js
     node estoque.js
+
+## Meus estudos de TI
+
+- Git
+- JavaScript
+- Python
