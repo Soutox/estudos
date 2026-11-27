@@ -1,4 +1,4 @@
-let estoque = 100;
+let estoque = 200;
 
 console.log("Estoque inicial:", estoque);
 console.log("Vendido: 35");
