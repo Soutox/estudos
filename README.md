@@ -17,3 +17,8 @@ Repositório de exercícios do meu curso de engenharia de software.
 - Git
 - JavaScript
 - Python
+
+## Sobre mim
+
+Estou iniciando meus estudos na área de Tecnologia da Informação.
+Meu objetivo é aprender programação e me tornar um profissional de TI.
