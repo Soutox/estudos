@@ -9,8 +9,8 @@ Repositório de exercícios do meu curso de engenharia de software.
 
 ## Como funciona cada programa ?
 
- - `ola.js`: diz meu nome, data local e olá empresa. javascript
- - `estoque.js`: Faz cálculo simples utilizando duas variáveis de venda e estoque. javascritp
+- `ola.js`: diz meu nome, data local e olá empresa. javascript
+- `estoque.js`: Faz cálculo simples utilizando duas variáveis de venda e estoque. javascritp
 
 ## Como rodar
 
@@ -26,3 +26,9 @@ Repositório de exercícios do meu curso de engenharia de software.
 
 Estou iniciando meus estudos na área de Tecnologia da Informação.
 Meu objetivo é aprender programação e me tornar um profissional de TI.
+
+## O que estou aprendendo
+
+- Terminal e PowerShell
+- Git e GitHub
+- Node.js
