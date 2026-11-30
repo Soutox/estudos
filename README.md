@@ -1,4 +1,4 @@
-# Aprendizado
+# Aprofundar os conhecimentos
 
 Repositório de exercícios do meu curso de engenharia de software.
 
