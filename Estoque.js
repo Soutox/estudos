@@ -1,8 +1,8 @@
 let estoque = 400;
-let venda = 35;
+let venda = 70;
 
 console.log("Estoque inicial:", estoque);
-console.log("Vendido: 35");
+console.log("Vendido:", venda);
 
 estoque = estoque - venda;
 
