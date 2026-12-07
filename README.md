@@ -26,3 +26,9 @@ Repositório de exercícios do meu curso de engenharia de software.
 
 Estou iniciando meus estudos na área de Tecnologia da Informação.
 Meu objetivo é aprender programação e me tornar um profissional de TI.
+
+## O que estou aprendendo
+
+- Terminal e PowerShell
+- Git e GitHub
+- Node.js
